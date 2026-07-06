@@ -1,0 +1,6 @@
+__pycache__/
+*.pt
+data/raw/
+data/processed/
+results/yolo_runs/
+.ipynb_checkpoints/
