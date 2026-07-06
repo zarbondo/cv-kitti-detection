@@ -1,0 +1,27 @@
+[
+  {
+    "model": "retinanet",
+    "best_mAP": 0.5268,
+    "best_mAP50": 0.829
+  },
+  {
+    "model": "faster_rcnn",
+    "best_mAP": 0.5131,
+    "best_mAP50": 0.8226
+  },
+  {
+    "model": "yolov5",
+    "best_mAP": 0.431,
+    "best_mAP50": 0.701
+  },
+  {
+    "model": "yolov8",
+    "best_mAP": 0.388,
+    "best_mAP50": 0.638
+  },
+  {
+    "model": "ssd",
+    "best_mAP": 0.1966,
+    "best_mAP50": 0.369
+  }
+]

@@ -1,0 +1,6 @@
+model,best_mAP,best_mAP50
+retinanet,0.5268,0.829
+faster_rcnn,0.5131,0.8226
+yolov5,0.431,0.701
+yolov8,0.388,0.638
+ssd,0.1966,0.369
