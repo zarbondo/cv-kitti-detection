@@ -1,0 +1,25 @@
+
+seed: 123
+
+data:
+  raw_dir: data/raw/kitti
+  processed_dir: data/processed
+  classes: [Car, Pedestrian, Cyclist]
+  val_size: 0.2
+  max_images: 3000   # сколько картинок брать, null = все
+
+train:
+  epochs: 12
+  batch_size: 8
+  lr: 0.0005
+  weight_decay: 0.0005
+  num_workers: 4
+  device: cuda
+  amp: true
+  img_size: 640
+
+eval:
+  score_threshold: 0.05
+  iou_type: bbox
+
+results_dir: results
